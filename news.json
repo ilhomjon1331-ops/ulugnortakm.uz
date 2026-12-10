@@ -1,5 +1,17 @@
 [
   {
+    "id": 23,
+    "type": "Yangilik",
+    "title": "🇺🇿BAYRAM MUBORAK",
+    "text": "10 - dekabr O'zbekiston Respublikasi Davlat madhiyasi qabul qilingan kun!\n\nO'zbekiston Respublikasi Davlat madhiyasi 1992 - yil 10 - dekabr kuni qabul qilingan. Madhiya Mutal Burhonov musiqasi, Abdulla Oripov she'ri asosida yaratilgan.",
+    "date": "2026-12-10",
+    "images": [
+      "https://raw.githubusercontent.com/ilhomjon1331-ops/ulugnortakm.uz/main/images/photo_1796899171_1224.jpg"
+    ],
+    "videos": [],
+    "image": "https://raw.githubusercontent.com/ilhomjon1331-ops/ulugnortakm.uz/main/images/photo_1796899171_1224.jpg"
+  },
+  {
     "id": 22,
     "type": "Yangilik",
     "title": "Kitob tavsiya",
