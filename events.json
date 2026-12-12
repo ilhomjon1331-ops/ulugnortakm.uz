@@ -1,5 +1,17 @@
 [
   {
+    "id": 81,
+    "title": "Suhbat",
+    "description": "Qatag‘on qurbonlari — xalqimiz tarixidagi eng alamli va unutilmas sahifalardan biridir. Ular o‘z hayotini ilm-ma’rifat, millat ravnaqi, ozodlik va Vatan kelajagi yo‘lida bag‘ishlagan fidoyi insonlar edi.\n\nTuman \"Kelajak markazi\" da, Uluğnor tuman axborot-kutubxona markazi xamkorligida \"Yangi avlod ijodkor yoşlar\" klub a'zolari iştirokida \"Ajdodlar xotirasi — avlodlar uçun ibrat\" mavzusida suhbat ötkazildi.",
+    "date": "2026-12-12",
+    "images": [
+      "https://raw.githubusercontent.com/ilhomjon1331-ops/ulugnortakm.uz/main/images/photo_1797053518_1282.jpg",
+      "https://raw.githubusercontent.com/ilhomjon1331-ops/ulugnortakm.uz/main/images/photo_1797053523_1285.jpg"
+    ],
+    "videos": [],
+    "image": "https://raw.githubusercontent.com/ilhomjon1331-ops/ulugnortakm.uz/main/images/photo_1797053518_1282.jpg"
+  },
+  {
     "id": 80,
     "title": "Davra suhbat",
     "description": "Uluğnor tuman axborot-kutubxona markazi mutaxassisi tomonidan  \"Kelajak markazi\" öquvçi yoşlar iştirokida \"Bir asr avvalgi uyğoniş\" mavzusida davra suhbat ötkazildi.",
