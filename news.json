@@ -1,5 +1,17 @@
 [
   {
+    "id": 25,
+    "type": "Yangilik",
+    "title": "қизикарли маьлумот",
+    "text": "Шу вақтга қадар шахмат бўйича жаҳон тожини қўлга киритган барча гроссмейстерлар бир суратда.",
+    "date": "2026-12-12",
+    "images": [
+      "https://raw.githubusercontent.com/ilhomjon1331-ops/ulugnortakm.uz/main/images/photo_1797053298_1260.jpg"
+    ],
+    "videos": [],
+    "image": "https://raw.githubusercontent.com/ilhomjon1331-ops/ulugnortakm.uz/main/images/photo_1797053298_1260.jpg"
+  },
+  {
     "id": 24,
     "type": "Yangilik",
     "title": "Jadid adabiyotidan",
