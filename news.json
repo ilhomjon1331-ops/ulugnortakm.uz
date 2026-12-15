@@ -1,5 +1,19 @@
 [
   {
+    "id": 28,
+    "type": "Yangilik",
+    "title": "Sovğa",
+    "text": "Andijon viloyati  Yoşlar işlar agentligi tomonidan, Uluğnor tuman axborot-kutubxona markaziga  keng kitobxonlar ommasi uçun mutolaa madaniyatini rivojlantiriş hamda  axoli örtasida kitobni öqiş madaniyatini tarbiyalaş samaradorligini oşiriş  maqsadida\n  \nJami 17 nomda 1117 nusxada kutubxona fondi boyitildi va ta'lim dargohlarini kasbiy va sohaviy badiiy ilmiy adabiyotlari  sovğa qilindi. \nUluğnor tumani axolisi va yoşlar nomidan  viloyat yoşlar işlar  agentligiga öz minnatdorçiligimizni  bildiramiz.",
+    "date": "2026-12-15",
+    "images": [
+      "https://raw.githubusercontent.com/ilhomjon1331-ops/ulugnortakm.uz/main/images/photo_1797333696_1318.jpg",
+      "https://raw.githubusercontent.com/ilhomjon1331-ops/ulugnortakm.uz/main/images/photo_1797333711_1321.jpg",
+      "https://raw.githubusercontent.com/ilhomjon1331-ops/ulugnortakm.uz/main/images/photo_1797333718_1324.jpg"
+    ],
+    "videos": [],
+    "image": "https://raw.githubusercontent.com/ilhomjon1331-ops/ulugnortakm.uz/main/images/photo_1797333696_1318.jpg"
+  },
+  {
     "id": 27,
     "type": "Yangilik",
     "title": "Лирик чекиниш",
